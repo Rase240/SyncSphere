@@ -1,5 +1,7 @@
 # SyncSphere — Distributed Real-Time Collaboration Platform
 
+[![CI](https://github.com/Rase240/SyncSphere/actions/workflows/ci.yml/badge.svg)](https://github.com/Rase240/SyncSphere/actions/workflows/ci.yml)
+
 SyncSphere is a web application where several people open the same document and edit it together in real
 time. Edits travel over **WebSockets (STOMP)**, are checked against a **revision number** so nobody silently
 overwrites a newer version, are stored in **PostgreSQL**, and are fanned out between multiple application
